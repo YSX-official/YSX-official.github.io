@@ -36,17 +36,17 @@ Here is my [RedNote](https://www.xiaohongshu.com/user/profile/65182d720000000024
 
 
 # 🎖️ Honors and Awards
-- 2025-26 IE Award
+- 2025-26 Information Engineering Awards for Academic Exchange
 - 2024-25 ELITE Stream Scholarship 
 - 2024-25 Yasumoto Int'l. Exch. Scholarship
 - 2023-24 Mr. and Mrs. Chin F. Foin Memorial Scholarship
 
 
 # 🔨 Research and Projects
-- Apr, 2026 - Present, LEGO reconstruction from multi-view images and depth map, CUHK (Research Intern; Computer Graphics + ML; Supervised by [Prof. Chi-Wing FU, Philip](https://www.cse.cuhk.edu.hk/~cwfu/))
-- Mar, 2026 - Present, Video-based 3D VLM, CUHK (Final Year Project; 3D Vision; Supervised by [Prof. Wanli Ouyang](https://wlouyang.github.io/))
-- Mar, 2026 - Present, 3D-Aware Visual-Language Reasoning, ETH Zürich, [VLG](https://vlg.inf.ethz.ch/) (Semester Project; 3D Vision)
-- Feb, 2025 - Present, Multi-oriented LEGO Stack Arts, CUHK (Research Intern; Computer Graphics; Supervised by [Prof. Chi-Wing FU, Philip](https://www.cse.cuhk.edu.hk/~cwfu/))
+- Dec, 2026 - Present, Video Understanding, CUHK (Final Year Project; 3D Vision; Supervised by [Prof. Wanli Ouyang](https://wlouyang.github.io/))
+- Apr, 2026 - Aug, 2026, LEGO reconstruction from multi-view images and depth map, CUHK (Research Intern; Computer Graphics + 3D Vision; Supervised by [Prof. Chi-Wing FU, Philip](https://www.cse.cuhk.edu.hk/~cwfu/))
+- Mar, 2026 - Nov, 2026, Learning Affinities, Optimizing Identities: Minimum Cost Multicut for 3D Object Mapping, ETH Zürich, [VLG](https://vlg.inf.ethz.ch/) (3D Vision)
+- Feb, 2025 - Jan, 2026, Computational Design of SNOT-based Multi-directional LEGO Stack Arts, CUHK (Research Intern; Computer Graphics; Supervised by [Prof. Chi-Wing FU, Philip](https://www.cse.cuhk.edu.hk/~cwfu/))
 - Sep, 2024 - Jan, 2025, AI-empowered LEGO Generation, CUHK (RA; Generative Models; Supervised by [Prof. Chi-Wing FU, Philip](https://www.cse.cuhk.edu.hk/~cwfu/))
 - Jun, 2024 - Aug, 2024, Computational LEGO Design, CUHK (Research Intern; Computer Graphics; Supervised by [Prof. Chi-Wing FU, Philip](https://www.cse.cuhk.edu.hk/~cwfu/))
 
