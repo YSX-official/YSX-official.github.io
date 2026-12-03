@@ -21,7 +21,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Shaoxuan YUAN<br>袁绍轩"
+  name             : "Shaoxuan YUAN"
   avatar           : "images/icon.png"
   bio              : "Undergraduate @ The Chinese University of Hong Kong (CUHK)<br>Exchange Student @ ETH Zürich"
   location         : "Sha Tin, Hong Kong"
