@@ -8,6 +8,12 @@
 
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  (function () {
+    var hour = new Date().getHours();
+    if (hour >= 19 || hour < 6) {
+      document.documentElement.classList.add('theme-night');
+    }
+  })();
 </script>
 
 <!-- For all browsers -->

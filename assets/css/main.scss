@@ -158,3 +158,76 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+html.theme-night {
+    background: #000;
+    color: #e8e8e8;
+    color-scheme: dark;
+
+    body,
+    .masthead,
+    .greedy-nav {
+        background: #000;
+        color: #e8e8e8;
+    }
+
+    .masthead {
+        border-bottom-color: #2c2c2c;
+    }
+
+    h1, h2, h3, h4, h5, h6,
+    .paper-title,
+    .author__name {
+        color: #f3f3f3;
+    }
+
+    .page__content h1,
+    .paper-box {
+        border-bottom-color: #2c2c2c;
+    }
+
+    a {
+        color: #8eb4ff;
+    }
+
+    .greedy-nav a {
+        color: #d5d5d5;
+
+        &:hover {
+            color: #fff;
+        }
+    }
+
+    .page__content .paper-links a,
+    .page__content .paper-venue a {
+        color: #8eb4ff;
+    }
+
+    .page__content .paper-links a:hover,
+    .page__content .paper-venue a:hover {
+        color: #c5d8ff;
+    }
+
+    .paper-authors {
+        color: #d0d0d0;
+    }
+
+    .paper-venue {
+        color: #b5b5b5;
+    }
+
+    .paper-highlight {
+        color: inherit;
+    }
+
+    .greedy-nav .hidden-links,
+    .author__urls {
+        background: #111;
+        border-color: #333;
+        color: #e8e8e8;
+    }
+
+    .author__avatar img {
+        border-color: #444;
+    }
+}
