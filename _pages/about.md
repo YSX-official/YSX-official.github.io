@@ -20,7 +20,7 @@ redirect_from:
 # About Me
 Hi! I am a year-4 undergraduate at [The Chinese University of Hong Kong (CUHK)](https://www.cuhk.edu.hk/english/index.html) majoring in Mathematics and Information Engineering (MIEG).
 
-My current research interests include 3D Vision, Computer Graphics, Computational Design, and Fabrication. Life is about experiencing life, and so I would like to explore more research areas and find what excites me the most, rather than following trends.
+My current research interests include 3D Vision and Computer Graphics. Life is about experiencing life, and so I would like to explore more research areas and find what excites me the most, rather than following trends.
 
 Here is my [RedNote](https://www.xiaohongshu.com/user/profile/65182d72000000002402c89f), recording a part of my life!
 
@@ -44,7 +44,7 @@ Here is my [RedNote](https://www.xiaohongshu.com/user/profile/65182d720000000024
 
 # 🔨 Research and Projects
 - Dec, 2026 - Present, Video Understanding, CUHK (Final Year Project; 3D Vision; Supervised by [Prof. Wanli Ouyang](https://wlouyang.github.io/))
-- Apr, 2026 - Aug, 2026, LEGO reconstruction from multi-view images and depth map, CUHK (Research Intern; Computer Graphics + 3D Vision; Supervised by [Prof. Chi-Wing FU, Philip](https://www.cse.cuhk.edu.hk/~cwfu/))
+- Apr, 2026 - Aug, 2026, LEGO Part Segmentation from Multi-view Images, CUHK (Research Intern; Computer Graphics + 3D Vision; Supervised by [Prof. Chi-Wing FU, Philip](https://www.cse.cuhk.edu.hk/~cwfu/))
 - Mar, 2026 - Nov, 2026, Learning Affinities, Optimizing Identities: Minimum Cost Multicut for 3D Object Mapping, ETH Zürich, [VLG](https://vlg.inf.ethz.ch/) (3D Vision)
 - Feb, 2025 - Jan, 2026, Computational Design of SNOT-based Multi-directional LEGO Stack Arts, CUHK (Research Intern; Computer Graphics; Supervised by [Prof. Chi-Wing FU, Philip](https://www.cse.cuhk.edu.hk/~cwfu/))
 - Sep, 2024 - Jan, 2025, AI-empowered LEGO Generation, CUHK (RA; Generative Models; Supervised by [Prof. Chi-Wing FU, Philip](https://www.cse.cuhk.edu.hk/~cwfu/))
