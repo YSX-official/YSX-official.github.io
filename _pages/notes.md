@@ -3,6 +3,7 @@ permalink: /notes/
 title: "Notes"
 excerpt: "Notes"
 author_profile: false
+published: false
 ---
 
 # Notes
