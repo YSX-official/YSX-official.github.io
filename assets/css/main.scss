@@ -230,4 +230,17 @@ html.theme-night {
     .author__avatar img {
         border-color: #444;
     }
+
+    .social-icons .fa,
+    .social-icons .fa-map-marker,
+    .social-icons .fa-map-marker-alt {
+        color: #e8e8e8;
+    }
+
+    .social-icons .fa-github,
+    .social-icons .fa-github-alt,
+    .social-icons .fa-github-square,
+    .author__urls_sm .fa-github {
+        color: #8eb4ff;
+    }
 }
