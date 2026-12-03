@@ -42,49 +42,100 @@
 
 .paper-box {
     display: flex;
-    justify-content: left;
+    justify-content: flex-start;
     align-items: center;
     flex-direction: row;
     flex-wrap: wrap;
-    border-bottom: 1px #efefef solid;
-    padding: 2em 0 2em 0;
-    
+    border-bottom: 1px solid #efefef;
+    padding: 1.6em 0;
 
-    .paper-box-image{
-        justify-content: center;
+    .paper-box-image {
         display: flex;
+        justify-content: flex-start;
         width: 100%;
-        order: 2;
-        img {
-            max-width: 400px;
-            box-shadow: 3px 3px 6px #888;
-            object-fit: cover;
-        }
-    }
-    
-    .paper-box-text{
-        max-width: 100%;
+        max-width: 280px;
         order: 1;
+
+        img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            background: #f4f4f4;
+            display: block;
+        }
     }
-    
+
+    .paper-box-text {
+        width: 100%;
+        max-width: 100%;
+        order: 2;
+        padding-top: 0.9em;
+    }
+
     @include breakpoint($medium) {
-        .paper-box-image{
-            justify-content: left;
-            min-width: 200px;
-            max-width: 40%;
-            order: 1;
-        }
-        
-        .paper-box-text{
-            justify-content: left;
-            padding-left: 2em;
-            max-width: 60%;
-            order: 2;
+        flex-wrap: nowrap;
+
+        .paper-box-image {
+            width: 240px;
+            min-width: 240px;
+            max-width: 240px;
+            flex: 0 0 240px;
         }
 
+        .paper-box-text {
+            flex: 1;
+            width: auto;
+            padding-top: 0;
+            padding-left: 1.6em;
+        }
     }
+}
 
+.paper-title {
+    margin: 0 0 0.45em;
+    color: #242424;
+    font-size: 1.15em;
+    font-weight: 700;
+    line-height: 1.35;
+}
 
+.paper-authors,
+.paper-venue,
+.paper-links {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.paper-authors {
+    margin-bottom: 0.25em;
+    color: #4a4a4a;
+}
+
+.paper-highlight {
+    color: inherit;
+    font-weight: 700;
+}
+
+.paper-venue {
+    margin-bottom: 0.7em;
+    color: #6d6d6d;
+}
+
+.page__content .paper-links a,
+.page__content .paper-venue a {
+    color: $link-color;
+    text-decoration: none;
+}
+
+.page__content .paper-links a:hover,
+.page__content .paper-venue a:hover {
+    color: $link-color-hover;
+    text-decoration: underline;
+}
+
+.paper-links .sep {
+    margin: 0 0.35em;
+    color: $link-color;
 }
 
 $scroll_offset : 2em;
