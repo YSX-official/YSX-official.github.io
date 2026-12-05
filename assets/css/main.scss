@@ -228,6 +228,7 @@
     display: flex;
     flex-direction: column;
     align-items: stretch;
+    gap: 0.5rem;
     background: transparent;
 }
 
@@ -237,10 +238,6 @@
     max-width: 100%;
     object-fit: contain;
     display: block;
-}
-
-.photo-card-image img + img {
-    border-top: 1px solid #efefef;
 }
 
 .photo-card-body {
@@ -321,10 +318,6 @@ html.theme-night {
     .photo-card {
         background: #111;
         border-color: #2c2c2c;
-    }
-
-    .photo-card-image img + img {
-        border-top-color: #2c2c2c;
     }
 
     .photo-card-title {
