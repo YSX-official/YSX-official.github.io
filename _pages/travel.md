@@ -26,7 +26,7 @@ author_profile: false
       {% endif %}
     </div>
     <div class="photo-card-body">
-      <h2 class="photo-card-title">{{ photo.title }}</h2>
+      <h2 class="photo-card-title">{% assign title_parts = photo.title | split: '&' %}{% if title_parts.size > 1 %}{{ title_parts[0] }}<span class="photo-card-amp">&amp;</span>{{ title_parts[1] }}{% else %}{{ photo.title }}{% endif %}</h2>
       <p class="photo-card-text">{{ photo.description }}</p>
     </div>
   </li>

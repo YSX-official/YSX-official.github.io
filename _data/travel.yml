@@ -19,7 +19,35 @@
   description: "A really beautiful garden to see the tulips in spring🌷."
 
 - title: "Hallstatt🇦🇹"
+  image: Hallstatt.JPG
+  description: "Fresh air and quiet small town."
+
+- title: "Gosau & St. Gilgen🇦🇹"
   image:
-    - Hallstatt.JPG
-    - Hallstatt2.JPG
-  description: "Fresh air and beautiful views."
+    - Gosau.JPG
+    - Gilgen.JPG
+  description: "Frozen lake and snow mountains."
+
+- title: "Notre Dame de Paris🇫🇷"
+  image: NotreDamedeParis.JPG
+  description: "Visited it finally!"
+
+- title: "Rotterdam🇳🇱"
+  image:
+    - Kinderdijk.JPG
+    - squarehouse.JPG
+  description: "Windmill village (Kinderdijk) and \"square house\"."
+
+- title: "Cape Roca🇵🇹"
+  image:
+    - CapeRoca.JPG
+    - CapeRoca2.JPG
+  description: "The most western point of Europe."
+
+- title: "CUHK"
+  image: CUHK.jpeg
+  description: "A wonderful afternoon in my university."
+
+- title: "Neuschwanstein Castle🇩🇪"
+  image: Neuschwanstein.JPG
+  description: "An amazing castle in the mountains."
