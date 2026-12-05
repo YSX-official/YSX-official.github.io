@@ -206,6 +206,69 @@
     color: $link-color-hover;
 }
 
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    align-items: start;
+    gap: 1.15rem;
+    margin: 1.15em 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.photo-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #efefef;
+    background: #fff;
+    overflow: hidden;
+}
+
+.photo-card-image {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    background: transparent;
+}
+
+.photo-card-image img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.photo-card-image img + img {
+    border-top: 1px solid #efefef;
+}
+
+.photo-card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 0.85rem 0.95rem 1rem;
+    box-sizing: border-box;
+}
+
+.photo-card-title {
+    margin: 0 0 0.45rem;
+    color: #242424;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.3;
+    max-height: 2.6em;
+    overflow: hidden;
+}
+
+.page__content .photo-card-text {
+    flex: 1 1 auto;
+    margin: 0;
+    overflow: auto;
+    color: #4a4a4a;
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 
@@ -253,6 +316,23 @@ html.theme-night {
     .paper-box,
     .note-item {
         border-bottom-color: #2c2c2c;
+    }
+
+    .photo-card {
+        background: #111;
+        border-color: #2c2c2c;
+    }
+
+    .photo-card-image img + img {
+        border-top-color: #2c2c2c;
+    }
+
+    .photo-card-title {
+        color: #f3f3f3;
+    }
+
+    .page__content .photo-card-text {
+        color: #d0d0d0;
     }
 
     .note-title {

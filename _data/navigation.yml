@@ -6,6 +6,9 @@ main:
   - title: "Projects"
     url: "/projects/"
 
+  - title: "Travel"
+    url: "/travel/"
+
   # Hidden for now. Uncomment to show Notes again.
   # - title: "Notes"
   #   url: "/notes/"

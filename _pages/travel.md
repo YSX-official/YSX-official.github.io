@@ -1,0 +1,35 @@
+---
+permalink: /travel/
+title: "Travel"
+excerpt: "Travel"
+author_profile: false
+---
+
+# Travel
+
+{% if site.data.travel and site.data.travel.size > 0 %}
+<ul class="photo-gallery">
+  {% for photo in site.data.travel %}
+  <li class="photo-card">
+    <div class="photo-card-image">
+      {% if photo.images %}
+        {% assign files = photo.images %}
+      {% else %}
+        {% assign files = photo.image %}
+      {% endif %}
+      {% if files.first and files.first.size > 1 %}
+        {% for file in files %}
+        <img src="{{ file | prepend: '/images/travel/' | relative_url }}" alt="{{ photo.title }}">
+        {% endfor %}
+      {% elsif files %}
+        <img src="{{ files | prepend: '/images/travel/' | relative_url }}" alt="{{ photo.title }}">
+      {% endif %}
+    </div>
+    <div class="photo-card-body">
+      <h2 class="photo-card-title">{{ photo.title }}</h2>
+      <p class="photo-card-text">{{ photo.description }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
