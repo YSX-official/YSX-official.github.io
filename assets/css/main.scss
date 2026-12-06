@@ -272,6 +272,58 @@
     line-height: 1.5;
 }
 
+.snake-game {
+    max-width: 420px;
+    margin-top: 1.15em;
+}
+
+.snake-board {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border: 1px solid #efefef;
+    background: #f7f7f7;
+    touch-action: none;
+}
+
+.snake-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 0.75rem;
+}
+
+.page__content .snake-score {
+    margin: 0;
+    color: #4a4a4a;
+    font-size: 0.95rem;
+}
+
+.page__content .snake-score strong {
+    color: #242424;
+}
+
+.snake-restart {
+    border: 1px solid #d9d9d9;
+    background: #fff;
+    color: #242424;
+    font: inherit;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.snake-restart {
+    margin-left: auto;
+    padding: 0.4rem 0.7rem;
+}
+
+.page__content .snake-status {
+    margin: 0.55rem 0 0;
+    color: #6d6d6d;
+    font-size: 0.92rem;
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 
@@ -406,5 +458,25 @@ html.theme-night {
     .social-icons .fa-github-square,
     .author__urls_sm .fa-github {
         color: #8eb4ff;
+    }
+
+    .snake-board {
+        border-color: #2c2c2c;
+        background: #111;
+    }
+
+    .page__content .snake-score,
+    .page__content .snake-status {
+        color: #d0d0d0;
+    }
+
+    .page__content .snake-score strong {
+        color: #f3f3f3;
+    }
+
+    .snake-restart {
+        border-color: #333;
+        background: #111;
+        color: #f3f3f3;
     }
 }
