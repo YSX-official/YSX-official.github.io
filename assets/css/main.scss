@@ -149,11 +149,16 @@ a.eth-wordmark,
         opacity: 0.72;
     }
 
-    img {
-        display: block;
-        width: auto;
+    span {
+        display: inline-block;
+        width: 5.58em;
         height: 0.95em;
-        border: 0;
+        max-width: 5.58em;
+        max-height: 0.95em;
+        background: currentColor;
+        vertical-align: baseline;
+        -webkit-mask: url("/assets/images/eth-wordmark.png") center / 100% 100% no-repeat;
+        mask: url("/assets/images/eth-wordmark.png") center / 100% 100% no-repeat;
     }
 }
 
@@ -459,9 +464,11 @@ html.theme-night {
         color: #c5d8ff;
     }
 
-    a.eth-wordmark img,
-    .page__content .paper-venue a.eth-wordmark img {
-        filter: invert(1);
+    a.eth-wordmark,
+    a.eth-wordmark:hover,
+    .page__content .paper-venue a.eth-wordmark,
+    .page__content .paper-venue a.eth-wordmark:hover {
+        color: #f3f3f3;
     }
 
     .paper-authors {
