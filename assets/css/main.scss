@@ -263,6 +263,13 @@
     font-style: normal;
 }
 
+.page__content .photo-card-date {
+    margin: -0.15rem 0 0.4rem;
+    color: #6d6d6d;
+    font-size: 0.82rem;
+    line-height: 1.4;
+}
+
 .page__content .photo-card-text {
     flex: 1 1 auto;
     margin: 0;
@@ -380,6 +387,10 @@ html.theme-night {
 
     .photo-card-title {
         color: #f3f3f3;
+    }
+
+    .page__content .photo-card-date {
+        color: #b5b5b5;
     }
 
     .page__content .photo-card-text {

@@ -1,53 +1,88 @@
 - title: "Vienna🇦🇹"
   image: infinity.JPG
+  date: 2026-04-05
   description: "Vienna is one of my favorite cities in the Europe, which is full of elegance."
 
 - title: "Bertastrasse🇨🇭"
   image: Bertastrasse.JPG
+  date: 2026-03-20
   description: "Sakura🌸"
 
 - title: "Nördlingen🇩🇪"
   image:
     - nordlingen.JPG
     - nordlingen2.JPG
+  date: 2026-05-25
   description: "Pilgrimage for Attack on Titan. たたかい!"
 
 - title: "Keukenhof🇳🇱"
   image:
     - Keukenhof.JPG
     - Keukenhof2.JPG
+  date: 2026-04-23
   description: "A really beautiful garden to see the tulips in spring🌷."
 
 - title: "Hallstatt🇦🇹"
   image: Hallstatt.JPG
+  date: 2026-04-07
   description: "Fresh air and quiet small town."
 
 - title: "Gosau & St. Gilgen🇦🇹"
   image:
     - Gosau.JPG
     - Gilgen.JPG
+  date: 2026-04-08
   description: "Frozen lake and snow mountains."
 
 - title: "Notre Dame de Paris🇫🇷"
   image: NotreDamedeParis.JPG
+  date: 2026-04-17
   description: "Visited it finally!"
 
 - title: "Rotterdam🇳🇱"
   image:
     - Kinderdijk.JPG
     - squarehouse.JPG
+  date: 2026-04-22
   description: "Windmill village (Kinderdijk) and \"square house\"."
 
 - title: "Cape Roca🇵🇹"
   image:
     - CapeRoca.JPG
     - CapeRoca2.JPG
+  date: 2026-03-04
   description: "The most western point of Europe."
 
 - title: "CUHK"
   image: CUHK.jpeg
+  date: 2025-12-12
   description: "A wonderful afternoon in my university."
 
 - title: "Neuschwanstein Castle🇩🇪"
   image: Neuschwanstein.JPG
+  date: 2026-05-24
   description: "An amazing castle in the mountains."
+
+- title: "Ghent🇧🇪"
+  image:
+    - Ghent.JPG
+    - Ghent2.JPG
+  date: 2026-04-19
+  description: "Classical architecture. Second photo is taken on the top of the Belfry of Ghent."
+
+- title: "Bruges🇧🇪"
+  image: Bruges.JPG
+  date: 2026-04-20
+  description: "Taken on the boat."
+
+- title: "East Lake, Wuhan"
+  image: EastLake.jpeg
+  date: 2024-12-21
+  description: "A beautiful park even in winter."
+
+- title: "Ocean Park Hong Kong"
+  image:
+    - OceanPark.JPG
+    - OceanPark2.jpeg
+  date: 2026-10-24
+  description: "Cute animals. Ocean Park has become my must-go spot every Halloween🎃."

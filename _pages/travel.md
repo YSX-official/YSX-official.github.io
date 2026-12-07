@@ -9,7 +9,8 @@ author_profile: false
 
 {% if site.data.travel and site.data.travel.size > 0 %}
 <ul class="photo-gallery">
-  {% for photo in site.data.travel %}
+  {% assign photos = site.data.travel | sort: "date" | reverse %}
+  {% for photo in photos %}
   <li class="photo-card">
     <div class="photo-card-image">
       {% if photo.images %}
@@ -27,6 +28,9 @@ author_profile: false
     </div>
     <div class="photo-card-body">
       <h2 class="photo-card-title">{% assign title_parts = photo.title | split: '&' %}{% if title_parts.size > 1 %}{{ title_parts[0] }}<span class="photo-card-amp">&amp;</span>{{ title_parts[1] }}{% else %}{{ photo.title }}{% endif %}</h2>
+      {% if photo.date %}
+      <p class="photo-card-date">{{ photo.date | date: "%-d %b %Y" }}</p>
+      {% endif %}
       <p class="photo-card-text">{{ photo.description }}</p>
     </div>
   </li>
