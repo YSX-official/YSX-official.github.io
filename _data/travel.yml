@@ -22,6 +22,20 @@
   date: 2026-04-23
   description: "A really beautiful garden to see the tulips in spring🌷."
 
+- title: "Rotterdam🇳🇱"
+  image:
+    - Kinderdijk.JPG
+    - squarehouse.JPG
+  date: 2026-04-22
+  description: "Windmill village (Kinderdijk) and \"square house\"."
+
+- title: "Hague🇳🇱"
+  image:
+    - Hague.JPG
+    - Hague2.JPG
+  date: 2026-04-22
+  description: "Peace Palace and Scheveningen."
+
 - title: "Hallstatt🇦🇹"
   image: Hallstatt.JPG
   date: 2026-04-07
@@ -34,17 +48,17 @@
   date: 2026-04-08
   description: "Frozen lake and snow mountains."
 
+- title: "Salzburg🇦🇹"
+  image:
+    - Salzburg.JPG
+    - Salzburg2.JPG
+  date: 2026-04-06
+  description: "Festung Hohensalzburg."
+
 - title: "Notre Dame de Paris🇫🇷"
   image: NotreDamedeParis.JPG
   date: 2026-04-17
   description: "Visited it finally!"
-
-- title: "Rotterdam🇳🇱"
-  image:
-    - Kinderdijk.JPG
-    - squarehouse.JPG
-  date: 2026-04-22
-  description: "Windmill village (Kinderdijk) and \"square house\"."
 
 - title: "Cape Roca🇵🇹"
   image:

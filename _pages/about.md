@@ -20,13 +20,13 @@ redirect_from:
 # About Me
 Hi! I am a year-4 undergraduate at [The Chinese University of Hong Kong (CUHK)](https://www.cuhk.edu.hk/english/index.html) majoring in Mathematics and Information Engineering (MIEG).
 
-My current research interests include 3D Vision and Computer Graphics. Life is about experiencing life, and so I would like to explore more research areas and find what excites me the most, rather than following trends.
+My current research interests include 3D Vision, Computer Graphics, and Graph Optimization. Life is about experiencing life, and so I would like to explore more research areas and find what excites me the most, rather than following trends.
 
 # 🔥 News
 - Feb, 2026: I’m currently on exchange at {% include eth-wordmark.html -%}!
 
 # 🎓 Educations
-- Sep, 2023 - Present, The Chinese University of Hong Kong, Hong Kong, BSc. in Mathematics and Information Engineering (MIEG)
+- Sep, 2023 - Present, The Chinese University of Hong Kong, Hong Kong, B.Sc. in Mathematics and Information Engineering (MIEG)
 - Feb, 2026 - Aug, 2026, ETH Zürich, Switzerland, Computer Science, Exchange Student
 
 
