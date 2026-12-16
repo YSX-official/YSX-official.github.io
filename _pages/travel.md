@@ -20,10 +20,10 @@ author_profile: false
       {% endif %}
       {% if files.first and files.first.size > 1 %}
         {% for file in files %}
-        <img src="{{ file | prepend: '/images/travel/' | relative_url }}" alt="{{ photo.title }}">
+        <img src="{{ file | prepend: '/images/travel/' | relative_url }}" alt="{{ photo.title }}" loading="lazy" decoding="async">
         {% endfor %}
       {% elsif files %}
-        <img src="{{ files | prepend: '/images/travel/' | relative_url }}" alt="{{ photo.title }}">
+        <img src="{{ files | prepend: '/images/travel/' | relative_url }}" alt="{{ photo.title }}" loading="lazy" decoding="async">
       {% endif %}
     </div>
     <div class="photo-card-body">
