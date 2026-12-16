@@ -23,6 +23,7 @@ Hi! I am a year-4 undergraduate at [The Chinese University of Hong Kong (CUHK)](
 My current research interests include 3D Vision, Computer Graphics, and Graph Optimization. Life is about experiencing life, and so I would like to explore more research areas and find what excites me the most, rather than following trends.
 
 # 🔥 News
+- Dec, 2026: Our work [Learning Affinities, Optimizing Identities: Minimum Cost Multicut for 3D Object Mapping](https://arxiv.org/html/2612.23742) is now available on arXiv.
 - Feb, 2026: I’m currently on exchange at {% include eth-wordmark.html -%}!
 
 # 🎓 Educations
