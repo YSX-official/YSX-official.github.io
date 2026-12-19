@@ -12,7 +12,7 @@ author_profile: false
 <div class="paper-box-text">
 <div class="paper-title">Computational Design of SNOT-based Multi-directional LEGO Stack Art</div>
 <div class="paper-authors"><span class="paper-highlight">Shaoxuan Yuan*</span>, Mingjun Zhou*, Chi-Wing Fu</div>
-<div class="paper-venue">Eurographics, 2027 (Conditionally Accepted)</div>
+<div class="paper-venue">Eurographics 2027 (Conditionally Accepted)</div>
 <div class="paper-links"><a href="https://github.com/YSX-official">Project Page</a></div>
 </div>
 </div>
